@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Garimpo da Ilha ✨ - Brechós do Centro de Floripa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Garimpo da Ilha ✨</h1>
+  <p>Brechós do Centro de Floripa: escolha um para ver horários, endereço e localização no mapa.</p>
+</header>
+<main>
+  <section class="filtros">
+    <input id="busca" type="search" placeholder="Buscar brechó pelo nome ou rua...">
+    <label><input id="abertos" type="checkbox"> Só abertos agora</label>
+    <button id="btnTodos" class="btn-mapa" type="button">🗺️ Ver todos no mapa</button>
+  </section>
+  <section id="mapaGeral" class="mapa-geral" hidden>
+    <div class="mapa-topo"><strong>🗺️ Brechós do Centro de Florianópolis</strong>
+      <button id="fecharMapa" class="voltar-mapa" type="button">✕ Fechar</button></div>
+    <iframe id="iframeGeral" title="Mapa com todos os brechós" loading="lazy"></iframe>
+  </section>
+  <section id="catalogo" class="grid"></section>
+  <section id="detalhe" class="detalhe" hidden></section>
+</main>
+<footer>Desenvolvido por Joyce, Lucas e Gabrielli, UFSC, 2026<br><small>Horários conforme informado pelos brechós. Confirme antes de ir.</small></footer>
+<script src="script.js"></script>
+</body>
+</html>
